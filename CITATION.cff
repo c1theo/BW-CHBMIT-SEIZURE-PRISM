@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-CHBMIT-SEIZURE-PRISM in your research, please cite this work."
+title: "BW-CHBMIT-SEIZURE-PRISM: Unsupervised Interictal Background Contrast, 18-Channel Spatial-Attention BiGRU, Balanced-Brier Simplex Stacking, and Mondrian Conformal Triage for Pediatric Scalp EEG Seizure Detection"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-27"
+url: "https://github.com/c1theo/BW-CHBMIT-SEIZURE-PRISM"
+license: "CC-BY-4.0"
